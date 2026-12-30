@@ -1,0 +1,5 @@
+log_id,name,email,message,sentiment,priority,timestamp
+1,Aarav Mehta,aarav@example.com,"Love the clean design and instant AI answers!",Positive,Low,2026-12-26 10:12:00
+2,Priya Nair,priya@example.com,"Where can I find the documentation for the recommender?",Neutral,Medium,2026-12-27 14:40:00
+3,Rohan Verma,rohan@example.com,"I encountered an error when filtering results, please fix.",Negative,High,2026-12-28 09:20:00
+4,Meera Iyer,meera@example.com,"Awesome smart website, runs smoothly locally.",Positive,Low,2026-12-29 16:05:00

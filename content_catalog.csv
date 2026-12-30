@@ -1,0 +1,9 @@
+item_id,title,category,tags,summary
+1,Getting Started with Python for Data Science,Tutorials,"python pandas numpy beginner","Learn variables, DataFrames, and core workflows for analyzing tabular datasets."
+2,Building Interactive Web Apps with Streamlit,Web Development,"streamlit python ui dashboard","Create clean, responsive data apps and smart websites purely in Python."
+3,Introduction to TF-IDF and Cosine Similarity,NLP & AI,"nlp tfidf sklearn similarity chatbot","Understand how text is converted into vectors for search and recommendation engines."
+4,Sentiment Analysis with Scikit-Learn,NLP & AI,"nlp sentiment classification logistic regression","Build a fast, lightweight text classifier to categorize customer feedback locally."
+5,Interactive Data Visualization with Plotly,Data Visualization,"plotly charts dashboard analytics","Design hoverable bar charts, pie charts, and histograms for web dashboards."
+6,Feature Engineering for Tabular Machine Learning,Machine Learning,"sklearn features encoding scaling","Improve model accuracy using imputation, scaling, and one-hot encoding."
+7,Designing Smart Search Bars for Websites,Web Development,"search nlp tfidf ux website","Add typo-tolerant, relevance-ranked search to your website content catalog."
+8,Automated Customer Support Triage,NLP & AI,"support automation priority sentiment","Route urgent user inquiries automatically using rule-based and ML scoring."

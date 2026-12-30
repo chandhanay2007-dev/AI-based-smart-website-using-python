@@ -1,0 +1,13 @@
+text,sentiment
+"This website is super fast and really helpful!",Positive
+"I love the clean layout and smart recommendations.",Positive
+"Great experience, the assistant answered my question immediately.",Positive
+"Awesome tool, very easy to use and well organized.",Positive
+"How do I export my analytics data to CSV?",Neutral
+"Can you tell me what Python libraries are required?",Neutral
+"Looking for information about your recommendation engine.",Neutral
+"Where can I find documentation for the project?",Neutral
+"The search bar did not return what I was looking for.",Negative
+"Very slow loading and confusing navigation menu.",Negative
+"I encountered an error when submitting the form, disappointed.",Negative
+"Poor experience, the page needs a lot of fixing.",Negative

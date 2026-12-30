@@ -1,0 +1,42 @@
+[
+  {
+    "intent": "services",
+    "question": "What services or features does this smart website offer?",
+    "answer": "This platform offers an AI-powered FAQ assistant, personalized content recommendations, automated feedback sentiment analysis, and a real-time analytics dashboard\u2014all running locally without paid APIs."
+  },
+  {
+    "intent": "pricing",
+    "question": "How much does it cost or is there a subscription fee?",
+    "answer": "Everything in this project is 100% free and open-source. You can run it locally using Python, Streamlit, scikit-learn, pandas, and Plotly with zero API fees."
+  },
+  {
+    "intent": "recommendation",
+    "question": "How does the recommendation engine work?",
+    "answer": "Our recommender uses TF-IDF vectorization and cosine similarity from scikit-learn to match your interests or selected article with the most relevant items in the catalog."
+  },
+  {
+    "intent": "contact",
+    "question": "How can I contact support or send feedback?",
+    "answer": "Open the 'Smart Contact & Sentiment' tab in the sidebar. Your message is automatically analyzed for sentiment and priority, then logged for follow-up."
+  },
+  {
+    "intent": "privacy",
+    "question": "Is my data sent to any external servers or third-party AI APIs?",
+    "answer": "No. All machine learning models and data files (CSV and JSON) stay completely local on your machine."
+  },
+  {
+    "intent": "tech_stack",
+    "question": "What technologies and Python libraries are used?",
+    "answer": "The website is built with Python, Streamlit for the web interface, scikit-learn for NLP and ML pipelines, pandas for data handling, and Plotly for interactive charts."
+  },
+  {
+    "intent": "hours",
+    "question": "What are your working hours or availability?",
+    "answer": "The AI assistant and smart website features are available 24/7. Human support typically responds within 1 business day."
+  },
+  {
+    "intent": "analytics",
+    "question": "Can I view site analytics and download submitted messages?",
+    "answer": "Yes! Visit the 'Analytics Dashboard' tab to explore sentiment distributions, query trends, and export logged messages as a CSV file."
+  }
+]
